@@ -1,4 +1,4 @@
-# Couple of things to know about properties:
+# Couple of things to know about available properties
 
 - Default value if property is not available is null. This happens if session is not started yet, there are fewer cars/drivers in session than positions available for leaderboard or no lap time is available.
 - First driver is always current driver.
