@@ -1,8 +1,10 @@
 # My menu
 # [Home][home]
 # [Usage][usage]
-# [Leaderboard types][leaderboard_types]
 - [Getting started](https://github.com/kaiusl/KLPlugins.DynLeaderboards/wiki/Usage#getting-started)
+- [Configuration](https://github.com/kaiusl/KLPlugins.DynLeaderboards/wiki/Usage#configuration)
+- [Creating your own dynamic leaderboard](https://github.com/kaiusl/KLPlugins.DynLeaderboards/wiki/Usage#creating-your-own-dynamic-leadeboard)
+# [Leaderboard types][leaderboard_types]
 # [Properties][properties]
 # [Troubleshooting][troubleshooting]
 
