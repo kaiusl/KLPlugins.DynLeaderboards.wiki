@@ -6,6 +6,8 @@
 - [Creating your own dynamic leaderboard](https://github.com/kaiusl/KLPlugins.DynLeaderboards/wiki/Usage#creating-your-own-dynamic-leadeboard)
 # [Leaderboard types][leaderboard_types]
 # [Properties][properties]
+- [Things to know](https://github.com/kaiusl/KLPlugins.DynLeaderboards/wiki/Available-properties#things-to-know)
+- [Properties listed](https://github.com/kaiusl/KLPlugins.DynLeaderboards/wiki/Usage#creating-your-own-dynamic-leadeboard)
 # [Troubleshooting][troubleshooting]
 
 [home]: https://github.com/kaiusl/KLPlugins.DynLeaderboards/wiki
