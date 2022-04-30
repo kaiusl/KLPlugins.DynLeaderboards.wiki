@@ -1,6 +1,12 @@
 # My menu
-* [Home][https://github.com/kaiusl/KLPlugins.DynLeaderboards/wiki]
-* [Configuration][https://github.com/kaiusl/KLPlugins.DynLeaderboards/wiki/Configuration]
-* [Leaderboard types][https://github.com/kaiusl/KLPlugins.DynLeaderboards/wiki/Available-leaderboard-types]
-* [Properties][https://github.com/kaiusl/KLPlugins.DynLeaderboards/wiki/Available-properties]
-* [Troubleshooting][https://github.com/kaiusl/KLPlugins.DynLeaderboards/wiki/Configuration]
+* [Home][home]
+* [Configuration][configuration]
+* [Leaderboard types][leaderboard_types]
+* [Properties][properties]
+* [Troubleshooting][troublshooting]
+
+[home]: https://github.com/kaiusl/KLPlugins.DynLeaderboards/wiki
+[configuration]: https://github.com/kaiusl/KLPlugins.DynLeaderboards/wiki/Configuration
+[leaderboard_types]: https://github.com/kaiusl/KLPlugins.DynLeaderboards/wiki/Available-leaderboard-types
+[properties]: https://github.com/kaiusl/KLPlugins.DynLeaderboards/wiki/Available-properties
+[troubleshooting]: https://github.com/kaiusl/KLPlugins.DynLeaderboards/wiki/Configuration
