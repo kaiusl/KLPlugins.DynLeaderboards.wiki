@@ -18,6 +18,8 @@
 # Properties listed
 
 ## General
+These properties are available directly under plugin as `DynLeaderboardsPlugin.<property name>`, for example `DynLeaderboardsPlugin.Color.Class.GT3`.
+
 | Property name | Description |
 | ----------- | ----------- |
 | `SessionPhase` | Session phase. |
@@ -29,6 +31,8 @@
 | `Color.DriverCategory.<category>` | Color for driver category. &lt;categort&gt; can be `Platinum`, `Gold`, `Silver`, `Bronze`. |
 
 ## For each car
+These properties are available directly under plugin as `DynLeaderboardsPlugin.<leaderboard name>.<position>.<property name>`, for example `DynLeaderboardsPlugin.Dynamic.5.Car.Number`.
+
 ### Car info
 | Property name | Description |
 | ----------- | ----------- |
@@ -83,7 +87,7 @@
 | `Laps.Last.Delta.ToAheadLast` | Last lap delta to ahead car's last lap. |
 | `Laps.Last.Delta.ToAheadInClassLast` | Last lap delta to class ahead car's last lap. |
 | *Dynamic* |  |
-| `Laps.Best.Delta.Dynamic.ToFocusedBest` | Best lap delta to the car's best based on currently displayed leaderboard. <ul><li>For `Overall` leaderboards it's delta to leader's best lap, </li><li>for `Class` it's delta to class leader's best lap </li><li>for any relative leaderboard it's delta to focused car's best lap.</li></ul> |
+| `Laps.Best.Delta.Dynamic.ToFocusedBest` | Best lap delta to the car's best based on currently displayed leaderboard. <ul><li>`Overall` -> Best lap delta to leader's best lap. </li><li>`Class` -> Best lap delta to class leader's best lap. </li><li>for any relative leaderboard it's delta to focused car's best lap.</li></ul> |
 | `Laps.Last.Delta.Dynamic.ToFocusedBest` | Same as above but last lap delta to other car's best lap. |
 | `Laps.Last.Delta.Dynamic.ToFocusedLast` | Same as above but last lap delta to other car's last lap. | 
 
@@ -138,6 +142,8 @@ Note that pit time counts time from the start of pitlane to the end, not just th
 | `RelativeOnTrackLapDiff` | Show if this car is ahead or behind by one lap (or more) of the focused car in relative on track leaderboard. <ul><li>`1` -> ahead</li><li>`0` -> same lap</li><li>`-1` -> behind</li></ul> |
 
 ### For each driver
+`DynLeaderboardsPlugin.<leaderboard name>.<position>.Driver.<driver number>.<property name>`, for example `DynLeaderboardsPlugin.Dynamic.5.Driver.1.FirstName`.
+
 | Property name | Description |
 | ----------- | ----------- |
 | `FirstName` | First name (Abcde) |
