@@ -20,5 +20,39 @@
 ## General
 | Property name | Description |
 | ----------- | ----------- |
-| SessionPhase | Session phase |
-| MaxStintTime | Maximum driver stint time |
+| SessionPhase | Session phase. |
+| MaxStintTime | Maximum driver stint time. |
+| MaxDriveTime | Maximum total driving time for driver for player car. This can be different for other teams if they have different number of drivers. |
+| Color.Class.&lt;class&gt; | Color for car class. &lt;class&gt; can be `GT3`, `GT4`, `CUP17`, `CUP21`, `ST15`, `ST21`, `CHL`, `TCX`. |
+| Color.Cup.&lt;cup category&gt;| Main color for team cup category. &lt;cup category&gt; can be `Overall`, `Silver`, `ProAm`, `Am`, `National`. |
+| Color.Cup.&lt;cup category&gt;.Text | Secondary color for team cup category. &lt;cup category&gt; can be `Overall`, `Silver`, `ProAm`, `Am`, `National`. |
+| Color.DriverCategory.&lt;category&gt; | Color for driver category. &lt;categort&gt; can be `Platinum`, `Gold`, `Silver`, `Bronze`. |
+
+## For each car
+### Car info
+| Property name | Description |
+| ----------- | ----------- |
+| Car.Number | Car number. |
+| Car.Model | Car model name. |
+| Car.Manufacturer | Car manufacturer. |
+| Car.Class | Car class. Is one of (`GT3`, `GT4`, `CUP17`, `CUP21`, `ST15`, `ST21`, `CHL`, `TCX`). |
+| Car.Class.Color | Car class color. |
+
+### Team info
+| Property name | Description |
+| ----------- | ----------- | 
+| Team.Name | Team name. |
+| Team.CupCategory | Team cup category. Is one of (`Overall`, `Silver`, `ProAm`, `Am`, `National`). |
+| Team.CupCategory.Color | Team cup category main color. My intention was to use as background color. |
+| Team.CupCategory.TextColor | Team cup category secondary color. My intention was to use as text color. | 
+
+### Lap info
+| <div style="width:500px">Property name</div> | Description |
+| ----------- | ----------- |
+| Laps.Count | Number of completed laps. |
+| Laps.Last.Time | Last lap time. |
+| Laps.Last.&lt;sector&gt; | Last lap sector time. &lt;sector&gt; can be `S1`, `S2`, `S3`. |
+| Laps.Best.Time | Best lap time. |
+| Laps.Best.&lt;sector&gt; | Best lap sector time. &lt;sector&gt; can be `S1`, `S2`, `S3` |
+| Laps.Current.Time | Current lap time. |
+| Best&lt;sector&gt; | Best sector time. &lt;sector&gt; can be `S1`, `S2`, `S3` | 
