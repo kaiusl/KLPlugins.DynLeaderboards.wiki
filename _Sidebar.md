@@ -3,7 +3,7 @@
 * [Configuration][configuration]
 * [Leaderboard types][leaderboard_types]
 * [Properties][properties]
-* [Troubleshooting][troublshooting]
+* [Troubleshooting][troubleshooting]
 
 [home]: https://github.com/kaiusl/KLPlugins.DynLeaderboards/wiki
 [configuration]: https://github.com/kaiusl/KLPlugins.DynLeaderboards/wiki/Configuration
