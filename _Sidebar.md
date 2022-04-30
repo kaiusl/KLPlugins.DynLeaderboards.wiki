@@ -2,6 +2,7 @@
 # [Home][home]
 # [Usage][usage]
 # [Leaderboard types][leaderboard_types]
+- [Getting started](https://github.com/kaiusl/KLPlugins.DynLeaderboards/wiki/Usage#getting-started)
 # [Properties][properties]
 # [Troubleshooting][troubleshooting]
 
