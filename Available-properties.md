@@ -1,4 +1,4 @@
-# Things to know
+# 1 Things to know
 
 - Default value if property is not available is null. This happens if session is not started yet, there are fewer cars/drivers in session than positions available for leaderboard or no lap time is available.
 - First driver is always current driver.
@@ -15,10 +15,10 @@
 	```
 - There are dynamic gaps and deltas to laps that change based on the currently selected leaderboard to show meaningful gaps for the current leaderboard. For example in overall leaderboard we show gaps to the overall leader, in class leaderboards to the class leader and so on.
 
-# Properties listed
+# 2 Properties listed
 
-## General
-These properties are available directly under plugin as `DynLeaderboardsPlugin.<property name>`, for example `DynLeaderboardsPlugin.Color.Class.GT3`.
+## 2.1 General
+These properties are available as `DynLeaderboardsPlugin.<property name>`, for example `DynLeaderboardsPlugin.Color.Class.GT3`.
 
 | Property name | Description |
 | ----------- | ----------- |
@@ -30,10 +30,16 @@ These properties are available directly under plugin as `DynLeaderboardsPlugin.<
 | `Color.Cup.<cup category>.Text` | Secondary color for team cup category. &lt;cup category&gt; can be `Overall`, `Silver`, `ProAm`, `Am`, `National`. |
 | `Color.DriverCategory.<category>` | Color for driver category. &lt;categort&gt; can be `Platinum`, `Gold`, `Silver`, `Bronze`. |
 
-## For each car
+## 2.2 For each dynamic leaderboard
+| Property name | Description |
+| ----------- | ----------- |
+| `CurrentLeaderboard` | Name of the currently selected leaderboard. Is one of (`Overall`, `Class`, `RelativeOverall`, `RelativeClass`, `PartialRelativeOverall`, `PartialRelativeClass`, `RelativeOnTrack`). See [Leaderboards](https://github.com/kaiusl/KLPlugins.DynLeaderboards/wiki/Available-leaderboard-types) for more info about what each type means. |
+| `FocusedPosInCurrentLeaderboard` | Integer that shows the position of focused car in currently selected leaderboard. |
+
+### 2.2.1 For each car
 These properties are available directly under plugin as `DynLeaderboardsPlugin.<leaderboard name>.<position>.<property name>`, for example `DynLeaderboardsPlugin.Dynamic.5.Car.Number`.
 
-### Car info
+#### Car info
 | Property name | Description |
 | ----------- | ----------- |
 | `Car.Number` | Car number. |
@@ -42,7 +48,7 @@ These properties are available directly under plugin as `DynLeaderboardsPlugin.<
 | `Car.Class` | Car class. Is one of (`GT3`, `GT4`, `CUP17`, `CUP21`, `ST15`, `ST21`, `CHL`, `TCX`). |
 | `Car.Class.Color` | Car class color. |
 
-### Team info
+#### Team info
 | Property name | Description |
 | ----------- | ----------- | 
 | `Team.Name` | Team name. |
@@ -50,7 +56,7 @@ These properties are available directly under plugin as `DynLeaderboardsPlugin.<
 | `Team.CupCategory.Color` | Team cup category main color. My intention was to use as background color. |
 | `Team.CupCategory.TextColor` | Team cup category secondary color. My intention was to use as text color. | 
 
-### Lap info
+#### Lap info
 | Property name | Description |
 | ----------- | ----------- |
 | `Laps.Count` | Number of completed laps. |
@@ -60,10 +66,7 @@ These properties are available directly under plugin as `DynLeaderboardsPlugin.<
 | `Laps.Best.<sector>` | Best lap sector time. &lt;sector&gt; can be `S1`, `S2`, `S3` |
 | `Laps.Current.Time` | Current lap time. |
 | `Best<sector>` | Best sector time. &lt;sector&gt; can be `S1`, `S2`, `S3` | 
-
-#### Deltas
-| Property name | Description |
-| ----------- | ----------- |
+| ***Deltas*** | |
 | `Laps.Best.Delta.ToOverallBest` | Best lap delta to overall best lap. |
 | `Laps.Best.Delta.ToClassBest` | Best lap delta to class best lap. |
 | `Laps.Best.Delta.ToLeaderBest` | Best lap delta to leader's best lap. |
@@ -91,7 +94,7 @@ These properties are available directly under plugin as `DynLeaderboardsPlugin.<
 | `Laps.Last.Delta.Dynamic.ToFocusedBest` | Same as above but last lap delta to other car's best lap. |
 | `Laps.Last.Delta.Dynamic.ToFocusedLast` | Same as above but last lap delta to other car's last lap. | 
 
-### Gaps
+#### Gaps
 | Property name | Description |
 | ----------- | ----------- |
 | `Gap.ToOverallLeader` | Total gap to the leader. |
@@ -104,7 +107,7 @@ These properties are available directly under plugin as `DynLeaderboardsPlugin.<
 | `Gap.Dynamic.ToFocused` | Gap that changes based on the currently selected dynamic leaderboard. <ul><li>`Overall` -> Total gap to the leader.</li><li>`Class` -> Total gap to the class leader.</li><li>`(Partial)RelativeOverall`, `(Partial)RelativeClass` -> Total gap to the focused car.</li><li>`RelativeOnTrack` -> Relative on track gap to the focused car. </li></ul>
 | `Gap.Dynamic.ToAhead` | Gap to the car ahead that changes based on the currently selected dynamic leaderboard. <ul><li>`(Partial)(Relative)Overall` -> Total gap to the car ahead in overall order.</li><li>`(Partial)(Relative)Class` -> Total gap to the car ahead in class.</li><li>`RelativeOnTrack` -> Relative gap to the car ahead on track. </li></ul>
 
-### Positions
+#### Positions
 | Property name | Description |
 | ----------- | ----------- |
 | `Position.Overall` | Current overall position. |
@@ -112,7 +115,7 @@ These properties are available directly under plugin as `DynLeaderboardsPlugin.<
 | `Position.Class` | Current class position. |
 | `Position.Class.Start` | Class position at the race start. |
 
-### Stint info
+#### Stint info
 | Property name | Description |
 | ----------- | ----------- |
 | `Stint.Current.Time` | Current stint time. | 
@@ -120,7 +123,7 @@ These properties are available directly under plugin as `DynLeaderboardsPlugin.<
 | `Stint.Last.Time` | Last stint time. | 
 | `Stint.Last.Laps` | Number of laps completed in last stint. |
 
-### Pit info
+#### Pit info
 | Property name | Description |
 | ----------- | ----------- |
 | `Pit.IsIn` | Is the car in pit lane? |
@@ -131,7 +134,7 @@ These properties are available directly under plugin as `DynLeaderboardsPlugin.<
 
 Note that pit time counts time from the start of pitlane to the end, not just the stationary time in pit box. 
 
-### Misc
+#### Misc
 | Property name | Description |
 | ----------- | ----------- |
 | `IsFinished` | Is the car finished? |
@@ -141,7 +144,7 @@ Note that pit time counts time from the start of pitlane to the end, not just th
 | `IsClassBestLapCar` | Is this the car that has class best lap? |
 | `RelativeOnTrackLapDiff` | Show if this car is ahead or behind by one lap (or more) of the focused car in relative on track leaderboard. <ul><li>`1` -> ahead</li><li>`0` -> same lap</li><li>`-1` -> behind</li></ul> |
 
-### For each driver
+#### For each driver
 `DynLeaderboardsPlugin.<leaderboard name>.<position>.Driver.<driver number>.<property name>`, for example `DynLeaderboardsPlugin.Dynamic.5.Driver.1.FirstName`.
 
 | Property name | Description |
