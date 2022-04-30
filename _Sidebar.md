@@ -1,6 +1,6 @@
 # My menu
-* [Home][home]
-* [Configuration][configuration]
+# [Home][home]
+# [Configuration][configuration]
 * [Leaderboard types][leaderboard_types]
 * [Properties][properties]
 * [Troubleshooting][troubleshooting]
