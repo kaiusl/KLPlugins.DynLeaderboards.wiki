@@ -1,4 +1,4 @@
-# Using the plugin for the first time
+# Getting started
 
 * Download the latest release from [Racedepartment](https://www.racedepartment.com/downloads/acc-simhub-dynamic-leaderboards-plugin.50424/) or [here](https://github.com/kaiusl/KLPlugins.Leaderboard/releases)
 * Copy all the files from folder SimHub to the SimHub root
