@@ -15,7 +15,9 @@
 	```
 - There are dynamic gaps and deltas to laps that change based on the currently selected leaderboard to show meaningful gaps for the current leaderboard. For example in overall leaderboard we show gaps to the overall leader, in class leaderboards to the class leader and so on.
 
-# General
+# Properties listed
+
+## General
 | Property name | Description |
 | ----------- | ----------- |
 | SessionPhase | Session phase |
