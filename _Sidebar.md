@@ -9,4 +9,4 @@
 [usage]: https://github.com/kaiusl/KLPlugins.DynLeaderboards/wiki/Usage
 [leaderboard_types]: https://github.com/kaiusl/KLPlugins.DynLeaderboards/wiki/Available-leaderboard-types
 [properties]: https://github.com/kaiusl/KLPlugins.DynLeaderboards/wiki/Available-properties
-[troubleshooting]: https://github.com/kaiusl/KLPlugins.DynLeaderboards/wiki/Configuration
+[troubleshooting]: https://github.com/kaiusl/KLPlugins.DynLeaderboards/wiki/Troubleshooting
