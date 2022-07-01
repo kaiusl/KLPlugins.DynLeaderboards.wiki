@@ -39,7 +39,7 @@ Now restart SimHub and start create your dashboard. You can use the AccDynLeader
 
 ## Publishing your dashboard
 
-So you have created your dynamic leaderboard and a custom dashboard that uses it and want to upload it. Since version [1.2.0]() the leaderboard configurations are saved in separate files so you could package them with your download and simplify the configuration needed by the end user. 
+So you have created your dynamic leaderboard and a custom dashboard that uses it and want to upload it. Since version [1.2.0](https://github.com/kaiusl/KLPlugins.DynLeaderboards/releases/tag/v1.2.0) the leaderboard configurations are saved in separate files so you could package them with your download and simplify the configuration needed by the end user. 
 
 How to include?
 - Go to "..\SimHub\PluginsData\KLPlugins\DynLeaderboards\leaderboardConfigs".
