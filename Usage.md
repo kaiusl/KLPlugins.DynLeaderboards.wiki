@@ -37,7 +37,6 @@ Final configuration step is to go to the "Controls and events" from SimHub sideb
 
 Now restart SimHub and start create your dashboard. You can use the AccDynLeaderboard as an example or modify it directly.
 
-<!--- Uncomment in v1.2.0
 ## Publishing you dashboard
 
 So you have created your dynamic leaderboard and a custom dashboard that uses it and want to upload it. Since version [1.2.0]() the leaderboard configurations are saved in separate files so you could package them with your download and simplify the configuration needed by the end user. 
@@ -48,4 +47,3 @@ How to include?
 - The end user must copy the file back to that location and the configuration will be automatically loaded. (I suggest you include the proper folder structure inside the download).
 
 Now the only configuration needed is to assign the buttons to change leaderboard types.
--->
