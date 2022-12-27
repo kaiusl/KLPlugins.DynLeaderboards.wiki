@@ -62,9 +62,15 @@ These properties are available directly under plugin as `DynLeaderboardsPlugin.<
 | `Laps.Count` | Number of completed laps. |
 | `Laps.Last.Time` | Last lap time. |
 | `Laps.Last.<sector>` | Last lap sector time. &lt;sector&gt; can be `S1`, `S2`, `S3`. |
+| `Laps.Last.IsValid` | Was last lap valid? |
+| `Laps.Last.IsOutLap` | Was last lap an out lap? |
+| `Laps.Last.IsInLap` | Was last lap an in lap? |
 | `Laps.Best.Time` | Best lap time. |
 | `Laps.Best.<sector>` | Best lap sector time. &lt;sector&gt; can be `S1`, `S2`, `S3` |
 | `Laps.Current.Time` | Current lap time. |
+| `Laps.Current.IsValid` | Is current lap valid? |
+| `Laps.Current.IsOutLap` | Is current lap an out lap? |
+| `Laps.Current.IsInLap` | Is current lap an in lap? |
 | `Best<sector>` | Best sector time. &lt;sector&gt; can be `S1`, `S2`, `S3` | 
 | ***Deltas*** | |
 | `Laps.Best.Delta.ToOverallBest` | Best lap delta to overall best lap. |
