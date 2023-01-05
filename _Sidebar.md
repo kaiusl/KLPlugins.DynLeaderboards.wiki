@@ -10,9 +10,11 @@
 - [Things to know](https://github.com/kaiusl/KLPlugins.DynLeaderboards/wiki/Available-properties#things-to-know)
 - [Properties listed](https://github.com/kaiusl/KLPlugins.DynLeaderboards/wiki/Available-properties#properties-listed)
 # [Troubleshooting][troubleshooting]
+# [Q&A][qa]
 
 [home]: https://github.com/kaiusl/KLPlugins.DynLeaderboards/wiki
 [usage]: https://github.com/kaiusl/KLPlugins.DynLeaderboards/wiki/Usage
 [leaderboard_types]: https://github.com/kaiusl/KLPlugins.DynLeaderboards/wiki/Available-leaderboard-types
 [properties]: https://github.com/kaiusl/KLPlugins.DynLeaderboards/wiki/Available-properties
 [troubleshooting]: https://github.com/kaiusl/KLPlugins.DynLeaderboards/wiki/Troubleshooting
+[qa]: https://github.com/kaiusl/KLPlugins.DynLeaderboards/wiki/Q&A
