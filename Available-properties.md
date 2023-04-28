@@ -108,7 +108,7 @@ These properties are available directly under plugin as `DynLeaderboardsPlugin.<
 | `Gap.ToFocused.Total` | Total gap to the focused car. |
 | `Gap.ToFocused.OnTrack` | Relative on track gap to the focused car. |
 | `Gap.ToAhead.Overall` | Total gap to the car ahead in overall order. |
-| `Gap.ToAhaed.Class` | Total gap to the car ahead in class. |
+| `Gap.ToAhead.Class` | Total gap to the car ahead in class. |
 | `Gap.ToAhead.OnTrack` | Relative gap to the car ahead on track. |
 | `Gap.Dynamic.ToFocused` | Gap that changes based on the currently selected dynamic leaderboard. <ul><li>`Overall` -> Total gap to the leader.</li><li>`Class` -> Total gap to the class leader.</li><li>`(Partial)RelativeOverall`, `(Partial)RelativeClass` -> Total gap to the focused car.</li><li>`RelativeOnTrack` -> Relative on track gap to the focused car. </li></ul>
 | `Gap.Dynamic.ToAhead` | Gap to the car ahead that changes based on the currently selected dynamic leaderboard. <ul><li>`(Partial)(Relative)Overall` -> Total gap to the car ahead in overall order.</li><li>`(Partial)(Relative)Class` -> Total gap to the car ahead in class.</li><li>`RelativeOnTrack` -> Relative gap to the car ahead on track. </li></ul>
