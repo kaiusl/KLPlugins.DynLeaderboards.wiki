@@ -34,7 +34,7 @@ These properties are available as `DynLeaderboardsPlugin.<property name>`, for e
 | Property name | Description |
 | ----------- | ----------- |
 | `CurrentLeaderboard` | Name of the currently selected leaderboard. Is one of (`Overall`, `Class`, `RelativeOverall`, `RelativeClass`, `PartialRelativeOverall`, `PartialRelativeClass`, `RelativeOnTrack`). See [Leaderboards](https://github.com/kaiusl/KLPlugins.DynLeaderboards/wiki/Available-leaderboard-types) for more info about what each type means. |
-| `FocusedPosInCurrentLeaderboard` | Integer that shows the position of focused car in currently selected leaderboard. Note that it is 0 based.  |
+| `FocusedPosInCurrentLeaderboard` | Integer that shows the position of focused car in currently selected leaderboard. Note that it is 0 based like an index to array positions.  |
 
 ### 2.2.1 For each car
 These properties are available directly under plugin as `DynLeaderboardsPlugin.<leaderboard name>.<position>.<property name>`, for example `DynLeaderboardsPlugin.Dynamic.5.Car.Number`.
