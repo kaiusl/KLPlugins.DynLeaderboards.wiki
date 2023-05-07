@@ -13,4 +13,3 @@
     - If it's `True` then the plugin haven't just recieved the first update and you need to wait a bit.
 - Wrong leaderboard order
     - It's an unknown bug, please report it as an issue here or in RaceDepartment forum.
-
