@@ -1,4 +1,4 @@
-# Menu
+# TOC
 
 ## [Home][home]
 
