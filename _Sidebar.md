@@ -1,3 +1,5 @@
+# Menu
+
 ## [Home][home]
 
 ## [Usage][usage]
