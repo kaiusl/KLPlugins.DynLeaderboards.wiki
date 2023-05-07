@@ -1,4 +1,4 @@
-# ToC
+# Table of Contents
 
 ## [Home][home]
 
