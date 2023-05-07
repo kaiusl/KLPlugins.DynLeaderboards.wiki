@@ -1,5 +1,3 @@
-# My menu
-
 ## [Home][home]
 
 ## [Usage][usage]
