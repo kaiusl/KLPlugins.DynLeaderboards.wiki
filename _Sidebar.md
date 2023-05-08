@@ -2,7 +2,7 @@
 
 ## [Home][home]
 
-## [Usage]
+## Usage
 - [Getting started](getting-started)
 - [Configuration](configuration)
 - [Creating custom dynamic leaderboard](creating-custom-dynamic-leadeboard)
