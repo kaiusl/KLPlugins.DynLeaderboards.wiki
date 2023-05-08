@@ -81,7 +81,7 @@ These properties are available directly under plugin as `DynLeaderboardsPlugin.<
 | `Laps.Last.Delta.Dynamic.ToFocusedBest` | Same as above but last lap delta to other car's best lap. |
 | `Laps.Last.Delta.Dynamic.ToFocusedLast` | Same as above but last lap delta to other car's last lap. | 
 
-#### Gaps
+### Gaps
 | Property name | Description |
 | ----------- | ----------- |
 | `Gap.ToOverallLeader` | Total gap to the leader. |
