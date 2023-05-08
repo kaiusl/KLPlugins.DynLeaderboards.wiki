@@ -8,8 +8,8 @@
 - [Configuration](configuration)
 - [Custom dynamic leaderboard](creating-custom-dynamic-leadeboard)
     - [Creation](creating-custom-dynamic-leadeboard)
-    - [Publishing your dashboard](creating-custom-dynamic-leadeboar#publishing-your-dashboard)
-    - [Things to know](creating-custom-dynamic-leadeboar#things-to-know)
+    - [Publishing your dashboard]creating-custom-dynamic-leadeboard#publishing-your-dashboard)
+    - [Things to know](creating-custom-dynamic-leadeboard#things-to-know)
 
 ## Features
 
