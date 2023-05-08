@@ -2,11 +2,6 @@
 
 ## [Home](home)
 
-[%collapsible]
-====
-This content is only revealed when the user clicks the block title.
-====
-
 ## Usage
 
 - [Getting started](getting-started)
@@ -23,8 +18,16 @@ This content is only revealed when the user clicks the block title.
 - [Properties](available-properties)
   - [General](available-properties#general)
   - [For each dynamic leaderboard](available-properties#for-each-dynamic-leaderboard)
-      - [For each car](available-properties#for-each-car)
-
+    - [For each car](available-properties#for-each-car)
+      - [Car info](available-properties#car-info)
+      - [Team info](available-properties#team-info)
+      - [Lap info](available-properties#lap-info)
+      - [Gaps](available-properties#gaps)
+      - [Positions](available-properties#positions)
+      - [Stint info](available-properties#stint-info)
+      - [Pit info](available-properties#pit-info)
+      - [Misc](available-properties#misc)
+      - [For each driver](available-properties#for-each-driver)
 
 ## [Troubleshooting](troubleshooting)
 
