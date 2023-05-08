@@ -6,11 +6,11 @@
 
 - [Getting started](getting-started)
 - [Configuration](configuration)
-- [Custom dynamic leaderboard](creating-custom-dynamic-leadeboard)
-  - [Creation](creating-custom-dynamic-leadeboard)
-  - [Publishing](creating-custom-dynamic-leadeboard#publishing-your-dashboard)
-  - [Things to know](creating-custom-dynamic-leadeboard#things-to-know)
-  - [Common patterns](creating-custom-dynamic-leadeboard#common-patterns)
+- [Custom dynamic leaderboard](custom-dynamic-leadeboard)
+  - [Creation](custom-dynamic-leadeboard)
+  - [Publishing](custom-dynamic-leadeboard#publishing-your-dashboard)
+  - [Things to know]custom-dynamic-leadeboard#things-to-know)
+  - [Common patterns](custom-dynamic-leadeboard#common-patterns)
 
 ## Features
 
