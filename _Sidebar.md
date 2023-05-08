@@ -7,9 +7,9 @@
 - [Getting started](getting-started)
 - [Configuration](configuration)
 - [Custom dynamic leaderboard](custom-dynamic-leadeboard)
-  - [Creation](custom-dynamic-leadeboard)
+  - [Creating one](custom-dynamic-leadeboard#creating-one)
   - [Publishing](custom-dynamic-leadeboard#publishing-your-dashboard)
-  - [Things to know]custom-dynamic-leadeboard#things-to-know)
+  - [Things to know](custom-dynamic-leadeboard#things-to-know)
   - [Common patterns](custom-dynamic-leadeboard#common-patterns)
 
 ## Features
