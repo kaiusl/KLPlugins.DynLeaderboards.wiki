@@ -5,21 +5,13 @@
 ## [Usage]
 - [Getting started](getting-started)
 - [Configuration](configuration)
-- [Creating your own dynamic leaderboard](creating-custom-dynamic-leadeboard)
+- [Creating custom dynamic leaderboard](creating-custom-dynamic-leadeboard)
 
 ## [Leaderboard types][leaderboard_types]
 
 ## [Properties][properties]
-- [Things to know](https://github.com/kaiusl/KLPlugins.DynLeaderboards/wiki/Available-properties#things-to-know)
 - [Properties listed](https://github.com/kaiusl/KLPlugins.DynLeaderboards/wiki/Available-properties#properties-listed)
 
 ## [Troubleshooting][troubleshooting]
 - [Compatibility](https://github.com/kaiusl/KLPlugins.DynLeaderboards/wiki/Troubleshooting#compatibility)
 - [Other](https://github.com/kaiusl/KLPlugins.DynLeaderboards/wiki/Troubleshooting#other)
-
-[home]: https://github.com/kaiusl/KLPlugins.DynLeaderboards/wiki
-[usage]: https://github.com/kaiusl/KLPlugins.DynLeaderboards/wiki/Usage
-[leaderboard_types]: https://github.com/kaiusl/KLPlugins.DynLeaderboards/wiki/Available-leaderboard-types
-[properties]: https://github.com/kaiusl/KLPlugins.DynLeaderboards/wiki/Available-properties
-[troubleshooting]: https://github.com/kaiusl/KLPlugins.DynLeaderboards/wiki/Troubleshooting
-[qa]: https://github.com/kaiusl/KLPlugins.DynLeaderboards/wiki/Q&A
