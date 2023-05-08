@@ -2,6 +2,11 @@
 
 ## [Home](home)
 
+[%collapsible]
+====
+This content is only revealed when the user clicks the block title.
+====
+
 ## Usage
 
 - [Getting started](getting-started)
