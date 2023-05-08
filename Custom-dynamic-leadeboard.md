@@ -46,7 +46,7 @@ Now the only configuration needed is to assign the buttons to change leaderboard
 
 ```javascript
 // Javascript
-var v = $prop('DynLeaderboardsPlugin.Dynamic.' + repeatindex() + '.Laps.Last.Time')
+return $prop('DynLeaderboardsPlugin.Dynamic.' + repeatindex() + '.Laps.Last.Time')
 
 // NCalc
 prop('DynLeaderboardsPlugin.Dynamic.' + repeatindex() + '.Laps.Last.Time')
@@ -70,6 +70,7 @@ The plugin provides a property for a gap to car ahead but not to the car behind.
 ```javascript
 var gap_to_ahead = $prop('DynLeaderboardsPlugin.Dynamic.' + repeatindex() + '.Gap.Dynamic.ToAhead')
 var gap_to_behind = $prop('DynLeaderboardsPlugin.Dynamic.' + (repeatindex() + 1) + '.Gap.Dynamic.ToAhead')
+// gap formatting
 ```
 
 ## Properties of the cars right ahead/behind of the player
@@ -81,10 +82,12 @@ Also see [#21](https://github.com/kaiusl/KLPlugins.DynLeaderboards/discussions/2
 ```javascript
 var idx = $prop('DynLeaderboardsPlugin.Dynamic.FocusedPosInCurrentLeaderboard') + 1
 var ahead = $prop('DynLeaderboardsPlugin.Dynamic.' + idx + '.Gap.Dynamic.ToAhead')
+// gap formatting
 ```
 ```javascript
 var idx = $prop('DynLeaderboardsPlugin.Dynamic.FocusedPosInCurrentLeaderboard') + 2
 var behind = $prop('DynLeaderboardsPlugin.Dynamic.' + idx + '.Gap.Dynamic.ToAhead')
+// gap formatting
 ```
 
 *Other*
@@ -92,10 +95,12 @@ var behind = $prop('DynLeaderboardsPlugin.Dynamic.' + idx + '.Gap.Dynamic.ToAhea
 ```javascript
 var idx = $prop('DynLeaderboardsPlugin.Dynamic.FocusedPosInCurrentLeaderboard')
 var ahead = $prop('DynLeaderboardsPlugin.Dynamic.' + idx + '.Laps.Last.Time')
+// gap formatting
 ```
 ```javascript
 var idx = $prop('DynLeaderboardsPlugin.Dynamic.FocusedPosInCurrentLeaderboard') + 2
 var behind = $prop('DynLeaderboardsPlugin.Dynamic.' + idx + '.Laps.Last.Time')
+// gap formatting
 ```
 
 ## Color cars on different laps differently on RelativeOnTrack leaderboards
