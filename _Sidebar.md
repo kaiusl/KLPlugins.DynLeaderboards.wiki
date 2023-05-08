@@ -8,8 +8,9 @@
 - [Configuration](configuration)
 - [Custom dynamic leaderboard](creating-custom-dynamic-leadeboard)
     - [Creation](creating-custom-dynamic-leadeboard)
-    - [Publishing your dashboard])(creating-custom-dynamic-leadeboard#publishing-your-dashboard)
+    - [Publishing](creating-custom-dynamic-leadeboard#publishing-your-dashboard)
     - [Things to know](creating-custom-dynamic-leadeboard#things-to-know)
+    - [Common patterns](creating-custom-dynamic-leadeboard#common-patterns)
 
 ## Features
 
