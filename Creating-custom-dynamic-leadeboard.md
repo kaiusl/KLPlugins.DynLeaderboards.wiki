@@ -52,9 +52,10 @@ if (v > 50000) { return format(v - 100000, '0', true) + 'L' }
 
 ### Gap to behind
 
-The plugin provides a property `Gaps.ToAhead` but not `Gaps.ToBehind`. The latter is found by shifting the index by one.
+The plugin provides a property for a gap to car ahead but not to the car behind. The latter is found by shifting the index by one.
 
 ```javascript
+var gap_to_ahead = $prop('DynLeaderboardsPlugin.Dynamic.' + repeatindex() + '.Gap.Dynamic.ToAhead')
 var gap_to_behind = $prop('DynLeaderboardsPlugin.Dynamic.' + (repeatindex() + 1) + '.Gap.Dynamic.ToAhead')
 ```
 
