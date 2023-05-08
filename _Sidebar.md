@@ -10,7 +10,7 @@
   - [Creating one](custom-dynamic-leadeboard#creating-one)
   - [Publishing](custom-dynamic-leadeboard#publishing-your-dashboard)
   - [Things to know](custom-dynamic-leadeboard#things-to-know)
-  - [Common patterns](custom-dynamic-leadeboard#common-patterns)
+  - [Patterns](custom-dynamic-leadeboard#patterns)
 
 ## Features
 
