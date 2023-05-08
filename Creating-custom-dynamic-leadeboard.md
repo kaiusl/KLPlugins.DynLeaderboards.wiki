@@ -39,3 +39,45 @@ Now the only configuration needed is to assign the buttons to change leaderboard
 - There are dynamic gaps and deltas to laps that change based on the currently selected leaderboard to show meaningful gaps for the current leaderboard. For example in overall leaderboard we show gaps to the overall leader, in class leaderboards to the class leader and so on.
 
 ## Common patterns
+
+### Gap formatting
+
+```javascript
+var v = $prop('DynLeaderboardsPlugin.Dynamic.' + repeatindex() + '.Gap.Dynamic.ToFocused')
+if (v == null) { return '' }
+// No gap can realistically be 50000 seconds without being more than a lap
+// and you cannot realistically be more than 50000 laps behind to break following
+if (v > 50000) { return format(v - 100000, '0', true) + 'L' }
+```
+
+### Gap to behind
+
+The plugin provides a property `Gaps.ToAhead` but not `Gaps.ToBehind`. The latter is found by shifting the index by one.
+
+```javascript
+var gap_to_behind = $prop('DynLeaderboardsPlugin.Dynamic.' + (repeatindex() + 1) + '.Gap.Dynamic.ToAhead')
+```
+
+### Properties of the cars right ahead/behind of the player
+
+**Gap**
+
+```javascript
+var idx = $prop('DynLeaderboardsPlugin.Dynamic.FocusedPosInCurrentLeaderboard') + 1
+var ahead = $prop('DynLeaderboardsPlugin.Dynamic.' + idx + '.Gap.Dynamic.ToAhead')
+```
+```javascript
+var idx = $prop('DynLeaderboardsPlugin.Dynamic.FocusedPosInCurrentLeaderboard') + 2
+var behind = $prop('DynLeaderboardsPlugin.Dynamic.' + idx + '.Gap.Dynamic.ToAhead')
+```
+
+**Other**
+
+```javascript
+var idx = $prop('DynLeaderboardsPlugin.Dynamic.FocusedPosInCurrentLeaderboard')
+var ahead = $prop('DynLeaderboardsPlugin.Dynamic.' + idx + '.Laps.Last.Time')
+```
+```javascript
+var idx = $prop('DynLeaderboardsPlugin.Dynamic.FocusedPosInCurrentLeaderboard') + 2
+var behind = $prop('DynLeaderboardsPlugin.Dynamic.' + idx + '.Laps.Last.Time')
+```
