@@ -42,6 +42,16 @@ Now the only configuration needed is to assign the buttons to change leaderboard
 
 # Common patterns
 
+## Access properties
+
+```javascript
+// Javascript
+var v = $prop('DynLeaderboardsPlugin.Dynamic.' + repeatindex() + '.Laps.Last.Time')
+
+// NCalc
+prop('DynLeaderboardsPlugin.Dynamic.' + repeatindex() + '.Laps.Last.Time')
+```
+
 ## Gap formatting
 
 ```javascript
@@ -50,6 +60,7 @@ if (v == null) { return '' }
 // No gap can realistically be 50000 seconds without being more than a lap
 // and you cannot realistically be more than 50000 laps behind to break following
 if (v > 50000) { return format(v - 100000, '0', true) + 'L' }
+return format(v, '0.00', true)
 ```
 
 ## Gap to behind
@@ -85,4 +96,24 @@ var ahead = $prop('DynLeaderboardsPlugin.Dynamic.' + idx + '.Laps.Last.Time')
 ```javascript
 var idx = $prop('DynLeaderboardsPlugin.Dynamic.FocusedPosInCurrentLeaderboard') + 2
 var behind = $prop('DynLeaderboardsPlugin.Dynamic.' + idx + '.Laps.Last.Time')
+```
+
+## Color cars on different laps differently on RelativeOnTrack leaderboards
+
+```javascript
+var current_lb = $prop('DynLeaderboardsPlugin.Dynamic.CurrentLeaderboard')
+var isRelative = current_lb == 'RelativeOnTrack' || current_lb == 'RelativeOnTrackWoPit'
+
+if (isRelative) {
+    var lapdiff = $prop('DynLeaderboardsPlugin.Dynamic.' + repeatindex() + '.RelativeOnTrackLapDiff')
+    if (lapdiff == 1) {
+        // Ahead
+        return "#FFFF8C00"
+    } else if (lapdiff == -1) {
+        // Behind
+        return "#FF00BFFF"
+    }
+}
+// Same lap
+return "#FFFFFFFF"
 ```
