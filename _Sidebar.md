@@ -2,10 +2,10 @@
 
 ## [Home][home]
 
-## [Usage][usage]
-- [Getting started](https://github.com/kaiusl/KLPlugins.DynLeaderboards/wiki/Getting-started)
-- [Configuration](https://github.com/kaiusl/KLPlugins.DynLeaderboards/wiki/Configuration)
-- [Creating your own dynamic leaderboard](https://github.com/kaiusl/KLPlugins.DynLeaderboards/wiki/Creating-custom-dynamic-leadeboard)
+## [Usage]
+- [Getting started](getting-started)
+- [Configuration](configuration)
+- [Creating your own dynamic leaderboard](creating-custom-dynamic-leadeboard)
 
 ## [Leaderboard types][leaderboard_types]
 
