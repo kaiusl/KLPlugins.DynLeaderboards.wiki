@@ -61,6 +61,8 @@ var gap_to_behind = $prop('DynLeaderboardsPlugin.Dynamic.' + (repeatindex() + 1)
 
 ### Properties of the cars right ahead/behind of the player
 
+Also see [#21](https://github.com/kaiusl/KLPlugins.DynLeaderboards/discussions/21) for more discussion.
+
 **Gap**
 
 ```javascript
