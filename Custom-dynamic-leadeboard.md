@@ -1,3 +1,5 @@
+# Creating one
+
 First head over to the "Dynamic leaderboards" tab in the settings and add a new dynamic leaderboard or edit the one already present. You can change the name by opening the dropdown menu and writing inside the corresponding box. Then all properties will be available as `DynLeaderboardsPlugin.<chosen name>.<pos>.<property name>`. For example you named your dynamic leaderboard as "MyDynLeaderboard" then you can do `DynLeaderboardsPlugin.MyDynLeaderboard.5.Car.Number` to get the fifth car's number in whatever leaderboard type is currently. If it's overall order you get the fifth car overall, if it's on track relative leaderboard you get the car that is in fifth position in that order.
 
 Next you need to set the leaderboards rotation and which ones you even want to see in your rotation. Check the toggle buttons and move leaderboards up and down. If there are unchecked leaderboards are simply ignored, doesn't matter in which location they are.
@@ -10,7 +12,7 @@ Final configuration step is to go to the "Controls and events" from SimHub sideb
 
 Now restart SimHub and start create your dashboard. You can use the AccDynLeaderboard as an example or modify it directly.
 
-## Publishing your dashboard
+# Publishing your dashboard
 
 So you have created your dynamic leaderboard and a custom dashboard that uses it and want to upload it. Since version [1.2.0](https://github.com/kaiusl/KLPlugins.DynLeaderboards/releases/tag/v1.2.0) the leaderboard configurations are saved in separate files so you could package them with your download and simplify the configuration needed by the end user. 
 
@@ -21,7 +23,7 @@ How to include?
 
 Now the only configuration needed is to assign the buttons to change leaderboard types.
 
-## Things to know
+# Things to know
 
 - Default value if property is not available is null. This happens if session is not started yet, there are fewer cars/drivers in session than positions available for leaderboard or no lap time is available.
 - First driver is always current driver.
@@ -38,9 +40,9 @@ Now the only configuration needed is to assign the buttons to change leaderboard
 	```
 - There are dynamic gaps and deltas to laps that change based on the currently selected leaderboard to show meaningful gaps for the current leaderboard. For example in overall leaderboard we show gaps to the overall leader, in class leaderboards to the class leader and so on.
 
-## Common patterns
+# Common patterns
 
-### Gap formatting
+## Gap formatting
 
 ```javascript
 var v = $prop('DynLeaderboardsPlugin.Dynamic.' + repeatindex() + '.Gap.Dynamic.ToFocused')
@@ -50,7 +52,7 @@ if (v == null) { return '' }
 if (v > 50000) { return format(v - 100000, '0', true) + 'L' }
 ```
 
-### Gap to behind
+## Gap to behind
 
 The plugin provides a property for a gap to car ahead but not to the car behind. The latter is found by shifting the index by one.
 
@@ -59,7 +61,7 @@ var gap_to_ahead = $prop('DynLeaderboardsPlugin.Dynamic.' + repeatindex() + '.Ga
 var gap_to_behind = $prop('DynLeaderboardsPlugin.Dynamic.' + (repeatindex() + 1) + '.Gap.Dynamic.ToAhead')
 ```
 
-### Properties of the cars right ahead/behind of the player
+## Properties of the cars right ahead/behind of the player
 
 Also see [#21](https://github.com/kaiusl/KLPlugins.DynLeaderboards/discussions/21) for more discussion.
 
