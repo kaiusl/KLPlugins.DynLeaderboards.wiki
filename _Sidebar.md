@@ -3,10 +3,9 @@
 ## [Home][home]
 
 ## [Usage][usage]
-- [Getting started](https://github.com/kaiusl/KLPlugins.DynLeaderboards/wiki/Usage#getting-started)
-- [Configuration](https://github.com/kaiusl/KLPlugins.DynLeaderboards/wiki/Usage#configuration)
-- [Creating your own dynamic leaderboard](https://github.com/kaiusl/KLPlugins.DynLeaderboards/wiki/Usage#creating-your-own-dynamic-leadeboard)
-- [Publishing your dashboard](https://github.com/kaiusl/KLPlugins.DynLeaderboards/wiki/Usage#publishing-your-dashboard)
+- [Getting started](https://github.com/kaiusl/KLPlugins.DynLeaderboards/wiki/Getting-started)
+- [Configuration](https://github.com/kaiusl/KLPlugins.DynLeaderboards/wiki/Configuration)
+- [Creating your own dynamic leaderboard](https://github.com/kaiusl/KLPlugins.DynLeaderboards/wiki/Creating-custom-dynamic-leadeboard)
 
 ## [Leaderboard types][leaderboard_types]
 
