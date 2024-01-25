@@ -56,28 +56,36 @@ These properties are available directly under plugin as `DynLeaderboardsPlugin.<
 | ***Deltas*** | |
 | `Laps.Best.Delta.ToOverallBest` | Best lap delta to overall best lap. |
 | `Laps.Best.Delta.ToClassBest` | Best lap delta to class best lap. |
+| `Laps.Best.Delta.ToCupBest` | Best lap delta to cup best lap. |
 | `Laps.Best.Delta.ToLeaderBest` | Best lap delta to leader's best lap. |
 | `Laps.Best.Delta.ToClassLeaderBest` | Best lap delta to class leader's best lap. |
+| `Laps.Best.Delta.ToCupLeaderBest` | Best lap delta to cup leader's best lap. |
 | `Laps.Best.Delta.ToFocusedBest` | Best lap delta to focused car's best lap. |
 | `Laps.Best.Delta.ToAheadBest` | Best lap delta to ahead car's best lap. |
 | `Laps.Best.Delta.ToAheadInClassBest` | Best lap delta to class ahead car's best lap. |
+| `Laps.Best.Delta.ToAheadInCupBest` | Best lap delta to cup ahead car's best lap. |
 | *Last to best* | |
 | `Laps.Last.Delta.ToOverallBest` | Last lap delta to overall best lap. |
 | `Laps.Last.Delta.ToClassBest` | Last lap delta to class best lap. |
+| `Laps.Last.Delta.ToCupBest` | Last lap delta to cup best lap. |
 | `Laps.Last.Delta.ToLeaderBest` | Last lap delta to leader's best lap. |
 | `Laps.Last.Delta.ToClassLeaderBest` | Last lap delta to class leader's best lap. |
+| `Laps.Last.Delta.ToCupLeaderBest` | Last lap delta to cup leader's best lap. |
 | `Laps.Last.Delta.ToFocusedBest` | Last lap delta to focused car's best lap. |
 | `Laps.Last.Delta.ToAheadBest` | Last lap delta to ahead car's best lap. |
 | `Laps.Last.Delta.ToAheadInClassBest` | Last lap delta to class ahead car's best lap. |
+| `Laps.Last.Delta.ToAheadInCupBest` | Last lap delta to cup ahead car's best lap. |
 | `Laps.Last.Delta.ToOwnBest` | Last lap delta to own best lap. |
 |  *Last to last* |  |
 | `Laps.Last.Delta.ToLeaderLast` | Last lap delta to leader's last lap. |
 | `Laps.Last.Delta.ToClassLeaderLast` | Last lap delta to class leader's last lap. |
+| `Laps.Last.Delta.ToCupLeaderLast` | Last lap delta to cup leader's last lap. |
 | `Laps.Last.Delta.ToFocusedLast` | Last lap delta to focused car's last lap. |
 | `Laps.Last.Delta.ToAheadLast` | Last lap delta to ahead car's last lap. |
 | `Laps.Last.Delta.ToAheadInClassLast` | Last lap delta to class ahead car's last lap. |
+| `Laps.Last.Delta.ToAheadInCupLast` | Last lap delta to cup ahead car's last lap. |
 | *Dynamic* |  |
-| `Laps.Best.Delta.Dynamic.ToFocusedBest` | Best lap delta to the car's best based on currently displayed leaderboard. <ul><li>`Overall` -> Best lap delta to leader's best lap. </li><li>`Class` -> Best lap delta to class leader's best lap. </li><li>for any relative leaderboard it's delta to focused car's best lap.</li></ul> |
+| `Laps.Best.Delta.Dynamic.ToFocusedBest` | Best lap delta to the car's best based on currently displayed leaderboard. <ul><li>`Overall` -> Best lap delta to leader's best lap. </li><li>`Class` -> Best lap delta to class leader's best lap. </li><li>`Cup` -> Best lap delta to cup leader's best lap. </li><li>for any relative leaderboard it's delta to focused car's best lap.</li></ul> |
 | `Laps.Last.Delta.Dynamic.ToFocusedBest` | Same as above but last lap delta to other car's best lap. |
 | `Laps.Last.Delta.Dynamic.ToFocusedLast` | Same as above but last lap delta to other car's last lap. | 
 
@@ -86,13 +94,15 @@ These properties are available directly under plugin as `DynLeaderboardsPlugin.<
 | ----------- | ----------- |
 | `Gap.ToOverallLeader` | Total gap to the leader. |
 | `Gap.ToClassLeader` | Total gap to the class leader. |
+| `Gap.ToCupLeader` | Total gap to the cup leader. |
 | `Gap.ToFocused.Total` | Total gap to the focused car. |
 | `Gap.ToFocused.OnTrack` | Relative on track gap to the focused car. |
 | `Gap.ToAhead.Overall` | Total gap to the car ahead in overall order. |
 | `Gap.ToAhead.Class` | Total gap to the car ahead in class. |
+| `Gap.ToAhead.Cup` | Total gap to the car ahead in cup. |
 | `Gap.ToAhead.OnTrack` | Relative gap to the car ahead on track. |
-| `Gap.Dynamic.ToFocused` | Gap that changes based on the currently selected dynamic leaderboard. <ul><li>`Overall` -> Total gap to the leader.</li><li>`Class` -> Total gap to the class leader.</li><li>`(Partial)RelativeOverall`, `(Partial)RelativeClass` -> Total gap to the focused car.</li><li>`RelativeOnTrack` -> Relative on track gap to the focused car. </li></ul>
-| `Gap.Dynamic.ToAhead` | Gap to the car ahead that changes based on the currently selected dynamic leaderboard. <ul><li>`(Partial)(Relative)Overall` -> Total gap to the car ahead in overall order.</li><li>`(Partial)(Relative)Class` -> Total gap to the car ahead in class.</li><li>`RelativeOnTrack` -> Relative gap to the car ahead on track. </li></ul>
+| `Gap.Dynamic.ToFocused` | Gap that changes based on the currently selected dynamic leaderboard. <ul><li>`Overall` -> Total gap to the leader.</li><li>`Class` -> Total gap to the class leader.</li><li>`Cup` -> Total gap to the cup leader.</li><li>`(Partial)RelativeOverall`, `(Partial)RelativeClass`, `(Partial)RelativeCup` -> Total gap to the focused car.</li><li>`RelativeOnTrack` -> Relative on track gap to the focused car. </li></ul>
+| `Gap.Dynamic.ToAhead` | Gap to the car ahead that changes based on the currently selected dynamic leaderboard. <ul><li>`(Partial)(Relative)Overall` -> Total gap to the car ahead in overall order.</li><li>`(Partial)(Relative)Class` -> Total gap to the car ahead in class.</li><li>`(Partial)(Relative)Cup` -> Total gap to the car ahead in cup.</li><li>`RelativeOnTrack` -> Relative gap to the car ahead on track. </li></ul>
 
 ### Positions
 | Property name | Description |
@@ -101,6 +111,8 @@ These properties are available directly under plugin as `DynLeaderboardsPlugin.<
 | `Position.Overall.Start` | Overall position at the race start. |
 | `Position.Class` | Current class position. |
 | `Position.Class.Start` | Class position at the race start. |
+| `Position.Cup` | Current cup position. |
+| `Position.Cup.Start` | Cup position at the race start. |
 
 ### Stint info
 | Property name | Description |
@@ -129,6 +141,7 @@ Note that pit time counts time from the start of pitlane to the end, not just th
 | `IsFocused` | Is this the focusd car? |
 | `IsOverallBestLapCar` | Is this the car that has overall best lap? |
 | `IsClassBestLapCar` | Is this the car that has class best lap? |
+| `IsCupBestLapCar` | Is this the car that has cup best lap? |
 | `RelativeOnTrackLapDiff` | Show if this car is ahead or behind by one lap (or more) of the focused car in relative on track leaderboard. <ul><li>`1` -> ahead</li><li>`0` -> same lap</li><li>`-1` -> behind</li></ul> |
 
 ### For each driver
