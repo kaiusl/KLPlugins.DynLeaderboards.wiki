@@ -1,5 +1,3 @@
 Welcome to the KLPlugins.DynLeaderboards wiki!
 
-This is an ACC specific (at least at the moment) leaderboard plugin providing simple switching between overall/class/relative leaderboards. 
-
-The reason for this plugin is that I found myself creating effectively the same dash leaderboard layout several times for overall leaderboard and then again for class leaderboard and so on. And then again when I decided to change something. With this plugin you need to create only one SimHub dash and assign buttons to swap between different leaderboard types. Also there seem to be some issues with SimHub's ACC leaderboard data, which I set on to fix with this plugin. I provide example dash (named AccDynLeaderboard) which I created for my own use. It's relatively simple one and designed to be used on smartphone.
+This wiki is empty now, head over to the new [docs site](https://kaiusl.github.io/KLPlugins.DynLeaderboards/stable/).
